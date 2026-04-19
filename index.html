@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+    <html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+        <title>Уютная кухня — кафе с домашней атмосферой</title>
+        <!-- Шрифт Inter -->
+        <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+        <!-- Основные стили -->
+        <link rel="stylesheet" href="style/style.css">
+    </head>
+    <body>
+
+        <header>
+            <div class="container header-inner">
+                <div class="logo">
+                <div class="logo-img"></div>
+                <div class="logo-text">Уютная <span>кухня</span></div>
+                </div>
+                <nav class="nav-links">
+                    <a href="#" id="menuLink">Меню</a>
+                    <a href="#booking-form" class="booking-link">К бронированию</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="container hero-grid">
+                    <div class="hero-img">
+                        <img src="style/img/body-test.png" alt="Интерьер кафе Уютная кухня" loading="lazy">
+                    </div>
+                    <div class="hero-content">
+                        <h1>Домашняя кухня в центре города</h1>
+                        <p>Бронируйте стол онлайн — мы подготовим всё к вашему приходу.</p>
+                        <a href="#booking-form" class="btn-primary">Забронировать стол</a>
+                    </div>
+                </div>
+            </section>
+
+            <div class="container inline-link-section">
+                <span>Нравится атмосфера?</span>
+                <a href="#booking-form" id="atmosphereLink">перейти к форме бронирования</a>
+            </div>
+
+            <section class="gallery">
+                <div class="container">
+                    <div class="slider-container" id="sliderContainer">
+                        <div class="slider-viewport">
+                            <div class="slider-track" id="sliderTrack"></div>
+                        </div>
+                        <button class="slider-btn btn-prev" id="prevSlide" aria-label="Предыдущий слайд">‹</button>
+                        <button class="slider-btn btn-next" id="nextSlide" aria-label="Следующий слайд">›</button>
+                    </div>
+                    <div class="dots" id="dotsContainer"></div>
+                </div>
+            </section>
+
+            <section class="faq">
+                <div class="container">
+                    <h2>Частые вопросы</h2>
+                    <div class="accordion" id="accordion">
+                        <div class="accordion-item">
+                            <div class="accordion-header">Часы работы <span class="icon"></span></div>
+                            <div class="accordion-content">
+                                <p>Пн–Чт 10:00–22:00 · Пт–Сб 10:00–23:00 · Вс 11:00–21:00</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <div class="accordion-header">Как добраться <span class="icon"></span></div>
+                            <div class="accordion-content">
+                                <p>м. Тверская, 5 минут пешком. Вход со двора, домофон 42.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <div class="accordion-header">Детям и особые пожелания <span class="icon"></span></div>
+                            <div class="accordion-content">
+                                <p>Детское меню и стульчики. Сообщите об аллергиях в форме бронирования.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="container" id="booking-form">
+                <div class="booking">
+                    <h2>Бронирование стола</h2>
+                    <div class="section-sub">Заполните поля — перезвоним для подтверждения.</div>
+                        <form id="bookingForm" novalidate>
+                            <div class="form-grid">
+                                <div class="form-field">
+                                    <label for="firstName">Имя</label>
+                                    <input type="text" id="firstName">
+                                    <div class="error-message" id="firstNameError"></div>
+                                </div>
+                                <div class="form-field">
+                                    <label for="lastName">Фамилия</label>
+                                    <input type="text" id="lastName">
+                                    <div class="error-message" id="lastNameError"></div>
+                                </div>
+                                <div class="form-field">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email">
+                                    <div class="error-message" id="emailError"></div>
+                                </div>
+                                <div class="form-field">
+                                    <label for="phone">Телефон</label>
+                                    <input type="tel" id="phone">
+                                    <div class="error-message" id="phoneError"></div>
+                                </div>
+                                <div class="form-field full-width">
+                                    <button type="submit" class="btn-submit">Отправить</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>«Уютная кухня» — тепло и вкус в каждом дне</p>
+        </footer>
+
+        <!-- Модальное окно успешной отправки -->
+        <div id="successModal" class="modal-overlay">
+            <div class="modal-card">
+                <h3>Заявка отправлена</h3>
+                <p>Спасибо! Мы перезвоним вам в ближайшее время для подтверждения бронирования.</p>
+                <button class="modal-close" id="closeModalBtn">Закрыть</button>
+            </div>
+        </div>
+
+        <!-- Подключаем JavaScript в конце body -->
+        <script src="js/script.js"></script>
+    </body>
+</html>
